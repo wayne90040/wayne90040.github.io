@@ -2,131 +2,157 @@
     {
         "name": "Acousdea 台灣製耳塞",
         "note": "怕吵又想戴久一點",
-        "url": "https://s.shopee.tw/gSq50pow5"
+        "url": "https://s.shopee.tw/gSq50pow5",
+        "group": "太吵的時候"
     },
     {
         "name": "Moldex 夢得適耳塞",
         "note": "把外面的聲音關小一點",
-        "url": "https://s.shopee.tw/1BP6fvnuvC"
+        "url": "https://s.shopee.tw/1BP6fvnuvC",
+        "group": "太吵的時候"
     },
     {
         "name": "貓太子靜音番茄計時器",
         "note": "手機放遠一點也能計時",
-        "url": "https://s.shopee.tw/115gTcoYGB"
+        "url": "https://s.shopee.tw/115gTcoYGB",
+        "group": "手機一直想拿"
     },
     {
         "name": "可視化讀書計時器",
         "note": "看得見時間在走",
-        "url": "https://s.shopee.tw/BWZU5rix2"
-    },
-    {
-        "name": "POLYWELL 觸控護眼檯燈",
-        "note": "預算有限的第一盞燈",
-        "url": "https://s.shopee.tw/1D9HmsMI1"
-    },
-    {
-        "name": "飛利浦品昊護眼檯燈",
-        "note": "晚上開火，燈要夠亮",
-        "url": "https://s.shopee.tw/4qIP2gj6rU"
-    },
-    {
-        "name": "BenQ MindDuo 2 護眼檯燈",
-        "note": "長時間看書的人",
-        "url": "https://s.shopee.tw/8KsHDAu4tV"
+        "url": "https://s.shopee.tw/BWZU5rix2",
+        "group": "手機一直想拿"
     },
     {
         "name": "金屬旋轉手機架",
         "note": "手機立著，不拿起來",
-        "url": "https://s.shopee.tw/4fyyqNjkCT"
+        "url": "https://s.shopee.tw/4fyyqNjkCT",
+        "group": "手機一直想拿"
+    },
+    {
+        "name": "POLYWELL 觸控護眼檯燈",
+        "note": "預算有限的第一盞燈",
+        "url": "https://s.shopee.tw/1D9HmsMI1",
+        "group": "燈不夠亮"
+    },
+    {
+        "name": "飛利浦品昊護眼檯燈",
+        "note": "晚上開火，燈要夠亮",
+        "url": "https://s.shopee.tw/4qIP2gj6rU",
+        "group": "燈不夠亮"
+    },
+    {
+        "name": "BenQ MindDuo 2 護眼檯燈",
+        "note": "長時間看書的人",
+        "url": "https://s.shopee.tw/8KsHDAu4tV",
+        "group": "燈不夠亮"
     },
     {
         "name": "桌上閱讀書架",
         "note": "書立起來，脖子輕鬆點",
-        "url": "https://s.shopee.tw/5AvFRIhqBa"
+        "url": "https://s.shopee.tw/5AvFRIhqBa",
+        "group": "脖子手腕痠"
     },
     {
         "name": "宏晉六段摺疊筆電架",
         "note": "螢幕墊高一點",
-        "url": "https://s.shopee.tw/50bpEziTWZ"
+        "url": "https://s.shopee.tw/50bpEziTWZ",
+        "group": "脖子手腕痠"
     },
     {
         "name": "360° 旋轉金屬筆電架",
         "note": "要穩一點就選這個",
-        "url": "https://s.shopee.tw/2qXKf0qivA"
-    },
-    {
-        "name": "可分隔伸縮書架",
-        "note": "桌上的書排排站",
-        "url": "https://s.shopee.tw/5VY5pvb54w"
-    },
-    {
-        "name": "POLYWELL 黏貼理線器",
-        "note": "線不要纏在一起",
-        "url": "https://s.shopee.tw/5LEfdcbiPv"
-    },
-    {
-        "name": "MUJI PP 抽屜整理盒",
-        "note": "小東西各有位置",
-        "url": "https://s.shopee.tw/AUwln7I2vw"
-    },
-    {
-        "name": "uni-ball one 鋼珠筆",
-        "note": "寫下今天要做的事",
-        "url": "https://s.shopee.tw/AKdLaoIgGv"
-    },
-    {
-        "name": "uni Signo RT1 鋼珠筆",
-        "note": "細字做筆記",
-        "url": "https://s.shopee.tw/AAJvOVJJbu"
-    },
-    {
-        "name": "3M 可再貼便條紙",
-        "note": "一張寫一件事",
-        "url": "https://s.shopee.tw/3LTbFxAl4G"
+        "url": "https://s.shopee.tw/2qXKf0qivA",
+        "group": "脖子手腕痠"
     },
     {
         "name": "Intopic 紓壓護腕墊",
         "note": "打字久了手腕靠一下",
-        "url": "https://s.shopee.tw/3Vn1SGA7jJ"
+        "url": "https://s.shopee.tw/3Vn1SGA7jJ",
+        "group": "脖子手腕痠"
     },
     {
         "name": "宏晉雲朵手托墊",
         "note": "軟軟的撐住手",
-        "url": "https://s.shopee.tw/3g6ReZ9UOM"
+        "url": "https://s.shopee.tw/3g6ReZ9UOM",
+        "group": "脖子手腕痠"
     },
     {
-        "name": "WOKY 雙層陶瓷杯",
-        "note": "休息時喝一口",
-        "url": "https://s.shopee.tw/3qPrqs8r3P"
+        "name": "可分隔伸縮書架",
+        "note": "桌上的書排排站",
+        "url": "https://s.shopee.tw/5VY5pvb54w",
+        "group": "桌面太亂"
     },
     {
-        "name": "TYESO 陶瓷塗層馬克杯",
-        "note": "熱飲放手邊",
-        "url": "https://s.shopee.tw/40jI3B8DiS"
+        "name": "POLYWELL 黏貼理線器",
+        "note": "線不要纏在一起",
+        "url": "https://s.shopee.tw/5LEfdcbiPv",
+        "group": "桌面太亂"
     },
     {
-        "name": "蒸氣熱敷眼罩",
-        "note": "長休息時閉眼一下",
-        "url": "https://s.shopee.tw/2VuUGQZedW"
+        "name": "MUJI PP 抽屜整理盒",
+        "note": "小東西各有位置",
+        "url": "https://s.shopee.tw/AUwln7I2vw",
+        "group": "桌面太亂"
     },
     {
         "name": "毛氈滑鼠桌墊",
         "note": "幫桌子鋪一塊安靜的地方",
-        "url": "https://s.shopee.tw/8AYr0ruiEU"
+        "url": "https://s.shopee.tw/8AYr0ruiEU",
+        "group": "桌面太亂"
     },
     {
-        "name": "耐熱玻璃分隔保鮮盒",
-        "note": "幫真的便當找個家",
-        "url": "https://s.shopee.tw/2Lb447aHyV"
+        "name": "uni-ball one 鋼珠筆",
+        "note": "寫下今天要做的事",
+        "url": "https://s.shopee.tw/AKdLaoIgGv",
+        "group": "想寫下來"
+    },
+    {
+        "name": "uni Signo RT1 鋼珠筆",
+        "note": "細字做筆記",
+        "url": "https://s.shopee.tw/AAJvOVJJbu",
+        "group": "想寫下來"
+    },
+    {
+        "name": "3M 可再貼便條紙",
+        "note": "一張寫一件事",
+        "url": "https://s.shopee.tw/3LTbFxAl4G",
+        "group": "想寫下來"
+    },
+    {
+        "name": "WOKY 雙層陶瓷杯",
+        "note": "休息時喝一口",
+        "url": "https://s.shopee.tw/3qPrqs8r3P",
+        "group": "該休息了"
+    },
+    {
+        "name": "TYESO 陶瓷塗層馬克杯",
+        "note": "熱飲放手邊",
+        "url": "https://s.shopee.tw/40jI3B8DiS",
+        "group": "該休息了"
+    },
+    {
+        "name": "蒸氣熱敷眼罩",
+        "note": "長休息時閉眼一下",
+        "url": "https://s.shopee.tw/2VuUGQZedW",
+        "group": "該休息了"
     },
     {
         "name": "Tumaz 10mm 瑜伽墊",
         "note": "組間也能伸展",
-        "url": "https://s.shopee.tw/1W1x4adSfM"
+        "url": "https://s.shopee.tw/1W1x4adSfM",
+        "group": "該休息了"
     },
     {
         "name": "Tumaz 瑜珈磚",
         "note": "伸展構不到時墊一下",
-        "url": "https://s.shopee.tw/1LiWsHe60L"
+        "url": "https://s.shopee.tw/1LiWsHe60L",
+        "group": "該休息了"
+    },
+    {
+        "name": "耐熱玻璃分隔保鮮盒",
+        "note": "幫真的便當找個家",
+        "url": "https://s.shopee.tw/2Lb447aHyV",
+        "group": "該休息了"
     }
 ]
